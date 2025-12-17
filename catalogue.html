@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catalogue - Green Para Santé-Beauté</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-content">
+        <div class="logo">
+          <img
+            src="logo.png"
+            alt="Green Para Santé-Beauté"
+            class="logo-image"
+          />
+          <div class="logo-text-group">
+            <span class="logo-mark">Green</span>
+            <span class="logo-text">Para Santé-Beauté</span>
+          </div>
+        </div>
+        <nav class="nav">
+          <a href="index.html">Accueil</a>
+          <a href="catalogue.html">Catalogue</a>
+          <a href="favoris.html">Favoris</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <h2>Catalogue produits</h2>
+            <p>Trouvez rapidement votre soin parmi les catégories proposées.</p>
+          </div>
+
+          <div class="toolbar">
+            <div class="search-wrapper">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Rechercher par nom de produit ou catégorie..."
+              />
+            </div>
+            <div class="filters">
+              <select id="categoryFilter">
+                <option value="">Toutes les catégories</option>
+                <option value="Effaclar">Effaclar (peaux à imperfections)</option>
+                <option value="Toleriane">Toleriane (peaux sensibles)</option>
+                <option value="Cicaplast">Cicaplast (réparateur)</option>
+                <option value="Anthelios">Anthelios (solaire)</option>
+                <option value="Lipikar">Lipikar (corps)</option>
+                <option value="Actifs visage">Actifs visage (sérums & soins)</option>
+                <option value="Eau thermale">Eau thermale</option>
+                <option value="Kerium">Kerium (capillaire)</option>
+                <option value="Déodorant">Déodorants</option>
+                <option value="Cleanance">Cleanance (Avène - imperfections)</option>
+                <option value="Hydrance">Hydrance (Avène - hydratation)</option>
+                <option value="Cicalfate">Cicalfate (Avène - réparateur)</option>
+                <option value="XeraCalm">XeraCalm (Avène - peaux sèches)</option>
+                <option value="Tolérance">Tolérance (Avène - hypersensible)</option>
+                <option value="Anti-âge">Anti-âge (Avène)</option>
+                <option value="Solaire">Solaire (Avène)</option>
+                <option value="Essentiels">Essentiels (Avène)</option>
+                <option value="Nutrition">Nutrition (Avène)</option>
+              </select>
+              <button id="showFavoritesToggle" class="btn btn-ghost">
+                Voir uniquement les favoris
+              </button>
+            </div>
+          </div>
+
+          <div id="productGrid" class="product-grid"></div>
+          <p id="emptyState" class="empty-state" hidden>
+            Aucun produit ne correspond à votre recherche. Essayez avec d'autres mots-clés
+            ou une autre catégorie.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <button id="whatsappButton" class="whatsapp-button" aria-label="Contacter sur WhatsApp">
+      <span class="wa-icon">🟢</span>
+      <span>WhatsApp</span>
+    </button>
+
+    <footer class="footer">
+      <div class="container footer-content">
+        <span>© <span id="year"></span> Green Para Santé-Beauté</span>
+        <span class="footer-note">Application démo – personnalisable selon vos besoins.</span>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
+
